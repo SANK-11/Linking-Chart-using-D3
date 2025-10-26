@@ -13,7 +13,8 @@ Build an interactive interface in **D3.js (v7)** that links a **treemap** and a 
 - Provide **interactive tooltips** that follow the cursor
 
 ![Interface Example](imgs/interface.png)
-
+![Interface ](imgs/click_treemap.gif)
+![Check](imgs/tooltip_treemap.gif)
 ---
 
 ## 🧠 Data Model
